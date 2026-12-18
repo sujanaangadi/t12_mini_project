@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en" data-theme="light" data-font="default" data-lh="normal" data-ls="normal">
 <head>
@@ -5,11 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Student Dashboard | GateTrack</title>
 <style>
-/* =====================================================
-   GateTrack – Student dashboard
-   All sizes use rem so the "Text size" control scales everything.
-   Themes (light / dark / high contrast) are plain CSS variables.
-   ===================================================== */
+
 :root{
   --bg:#f4f6f9;--card:#fff;--ink:#16213a;--mut:#566176;--line:#dde3ec;--line2:#eef1f6;
   --brand:#0b6e8a;--btn:#0b6e8a;--btn-ink:#fff;--btn-hover:#095a73;
@@ -50,7 +47,7 @@ h1,h2,h3,h4,h5,h6,p{margin:0}
 
 .app{display:flex;height:100%}
 
-/* ---------- Sidebar ---------- */
+
 aside{width:17.5rem;flex:none;background:linear-gradient(180deg,var(--side),var(--side2));color:var(--side-ink);display:flex;flex-direction:column;gap:.9rem;padding:1.1rem .9rem;overflow-y:auto;border-right:var(--bd) solid transparent}
 html[data-theme="contrast"] aside{border-right-color:#fff}
 .brand{display:flex;align-items:center;gap:.65rem;padding:.1rem .35rem .3rem}
@@ -87,7 +84,7 @@ html[data-theme="contrast"] .nv.on{outline:2px solid #fff}
 .foot button:hover{background:rgba(255,255,255,.08)}
 .foot button:focus-visible{outline:3px solid #8fe3f5;outline-offset:2px}
 
-/* ---------- Main + top bar ---------- */
+
 main{flex:1;min-width:0;overflow-y:auto;outline:none}
 .top{display:flex;align-items:center;gap:.8rem;padding:.7rem 1.5rem;background:var(--card);border-bottom:var(--bd) solid var(--line);position:sticky;top:0;z-index:5;color:var(--mut);font-size:.875rem;min-height:3.8rem}
 .top .year{font-weight:600;color:var(--ink);white-space:nowrap}
@@ -103,7 +100,7 @@ main{flex:1;min-width:0;overflow-y:auto;outline:none}
 .hb.av{border:0;background:linear-gradient(135deg,#0b2540,#0b6e8a);color:#fff;font-weight:700;font-size:1rem}
 html[data-theme="contrast"] .hb.av{background:#000;border:2px solid #fff}
 
-/* ---------- Pop-ups ---------- */
+
 .pop{display:none;position:absolute;right:0;top:calc(100% + .6rem);width:19rem;max-width:calc(100vw - 1.5rem);background:var(--card);border:var(--bd) solid var(--line);border-radius:.9rem;box-shadow:var(--shadow-hi);padding:1rem;z-index:30;color:var(--ink);font-size:.9rem}
 html[data-theme="contrast"] .pop{border-width:2px}
 .pop.show{display:block;animation:rise .18s ease both}
@@ -114,7 +111,7 @@ html[data-theme="contrast"] .pop{border-width:2px}
 .pop .pl:hover{background:var(--line2)}.pop .out{color:#c0152f}
 html[data-theme="dark"] .pop .out{color:#ff8a8a}
 
-/* ---------- Accessibility panel ---------- */
+
 .pop.a11y{width:23rem;max-height:calc(100vh - 5.5rem);overflow-y:auto;padding:0}
 .a11y-h{display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.1rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card);z-index:1;border-radius:.9rem .9rem 0 0}
 .a11y-h h2{font-size:1.05rem;display:flex;align-items:center;gap:.5rem}
@@ -150,7 +147,7 @@ input.sw:checked::after{transform:translateX(1.1rem)}
 .hint{font-size:.74rem;color:var(--mut);margin-top:.7rem;text-align:center}
 kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:.3rem;padding:0 .3rem;font:inherit;font-size:.72rem}
 
-/* ---------- Page content ---------- */
+
 #view{max-width:68rem;margin:0 auto;padding:1.6rem 1.5rem 3rem}
 #view>*{animation:rise .3s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -191,8 +188,7 @@ html[data-theme="contrast"] .sic{border:2px solid #fff}
 .tile b{font-size:.98rem;font-weight:600}
 .tile small{color:var(--mut);font-size:.8rem;line-height:1.35}
 .tile .go{position:absolute;right:1rem;top:1.1rem;color:var(--mut);width:1rem;height:1rem}
-
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr));gap:1rem}
+   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr));gap:1rem}
 .gc{display:flex;flex-direction:column;gap:.5rem;padding:1rem 1.1rem 1rem;text-decoration:none;color:var(--ink);border-top:4px solid var(--ac,var(--brand));transition:transform .18s,box-shadow .18s}
 .gc:hover{transform:translateY(-3px);box-shadow:var(--shadow-hi)}
 .gc-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
@@ -235,12 +231,12 @@ th{color:var(--mut);font-size:.7rem;letter-spacing:.06em;text-transform:uppercas
 .cb{flex:1;height:.5rem;background:var(--line2);border-radius:1rem;overflow:hidden}.cb i{display:block;height:100%;background:var(--brand)}
 .score{font-size:1.6rem;font-weight:700}
 
-/* chart */
+
 .gl{stroke:var(--line)}.gt{fill:var(--mut)}.gv{fill:var(--ink)}.gb{fill:var(--line)}
 .bar-ok{fill:var(--ok)}.bar-warn{fill:var(--warn)}
 html[data-theme="contrast"] .bar-ok,html[data-theme="contrast"] .bar-warn{stroke:#fff;stroke-width:2}
 
-/* ---------- Accessibility modes ---------- */
+
 html[data-font="readable"] body,html[data-font="readable"] button,html[data-font="readable"] input{font-family:Verdana,Tahoma,"Segoe UI",sans-serif}
 html[data-font="dyslexia"] body,html[data-font="dyslexia"] button,html[data-font="dyslexia"] input{font-family:"Comic Sans MS","Comic Neue","Trebuchet MS",Verdana,sans-serif}
 html[data-font="dyslexia"] body{letter-spacing:.03em;word-spacing:.1em}
@@ -255,7 +251,7 @@ html.rm *,html.rm *::before,html.rm *::after{animation:none!important;transition
 #ruler{position:fixed;left:0;right:0;height:2.6rem;top:40%;pointer-events:none;z-index:90;box-shadow:0 0 0 100vmax rgba(0,0,0,.42);border-top:2px solid #ffbf00;border-bottom:2px solid #ffbf00;display:none}
 html.ruler #ruler{display:block}
 
-/* ---------- Responsive ---------- */
+
 .scrim{display:none;position:fixed;inset:0;background:rgba(8,20,36,.5);z-index:15}
 @media(max-width:60rem){
   aside{position:fixed;inset:0 auto 0 0;z-index:20;transform:translateX(-100%);visibility:hidden;transition:transform .22s,visibility .22s;box-shadow:6px 0 28px rgba(0,0,0,.3);max-width:85vw}
@@ -273,7 +269,7 @@ html.ruler #ruler{display:block}
 </head>
 <body>
 
-<!-- Icon sprite -->
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
@@ -291,7 +287,7 @@ html.ruler #ruler{display:block}
   <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
   <symbol id="i-speaker" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
   <symbol id="i-reset" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></symbol>
-  <!-- Universal access: circle, head, outstretched arms, body and legs -->
+
   <symbol id="i-a11y" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7.2" r="1.3" fill="currentColor" stroke="none"/><path d="M6.8 10.2c3.4 1 6.6 1 10.4 0"/><path d="M12 10.8v3.4"/><path d="M9.2 18.3 12 14.2l2.8 4.1"/></symbol>
 </svg>
 
@@ -380,10 +376,9 @@ html.ruler #ruler{display:block}
 </div>
 
 <script>
-// ---------- Login check ----------
 const token = sessionStorage.getItem("token");
 let user = {};
-try { user = JSON.parse(sessionStorage.getItem("user") || "{}"); } catch (e) {}
+   try { user = JSON.parse(sessionStorage.getItem("user") || "{}"); } catch (e) {}
 
 if (!token || user.role !== "student") {
     if (token) alert("Access denied. Student account required.");
@@ -399,9 +394,8 @@ document.getElementById("logout").onclick = function () {
     location.href = "index.html";
 };
 
-// ---------- Gates ----------
 const PALETTE = [["#2563a8", "#e4edf8"], ["#0f7c8c", "#e0f3f5"], ["#4a5fa8", "#e8ebf7"], ["#2f7f5f", "#e3f3ec"], ["#a8681f", "#f7ecdd"], ["#5b4b8a", "#ebe7f4"], ["#3d6f8e", "#e3eef4"], ["#7a5a2e", "#f3ece1"]];
-let GATES = [];   // loaded from server/gates.json: [id, title, accent, background, description, requirements, rubric]
+let GATES = [];
 const CRIT = { technicalScore: "Technical", innovationScore: "Innovation", presentationScore: "Presentation", documentationScore: "Documentation", teamworkScore: "Teamwork" };
 const CHIP = { none: "Not started", prog: "In progress", ok: "Complete", warn: "Action needed" };
 
@@ -424,7 +418,6 @@ function gateInfo(id) {
     return { id, list, s, k: "prog", label: "Approved by guide, waiting for reviewer" };
 }
 
-// ---------- Sidebar ----------
 function navItems() {
     const done = G.filter(x => x.k === "ok").length;
     return [
@@ -481,7 +474,6 @@ document.getElementById("menu").onclick = () => sideOpen(!document.getElementByI
 document.getElementById("scrim").onclick = () => sideOpen(false);
 document.getElementById("nav").addEventListener("click", () => sideOpen(false));
 
-// ---------- Open uploaded documents ----------
 async function openFile(sid, fid, name) {
     const isPdf = /\.pdf$/i.test(name);
     const popup = isPdf ? window.open("", "_blank") : null;
@@ -500,7 +492,6 @@ function fileLinks(s) {
     return (s.files || []).map(f => '<a class="file" href="#" role="button" data-s="' + s.id + '" data-f="' + f.id + '" data-n="' + esc(f.original_name) + '">' + I("file") + "<span>" + esc(f.original_name) + "</span></a>").join("") || '<span class="muted">No files</span>';
 }
 
-// ---------- Bar graph (marks per gate) ----------
 function reviewed(x) { return x.list.find(s => s.review_status); }
 
 function chartSvg(items) {
@@ -551,7 +542,6 @@ function guideCards(g) {
         (g[6] ? '<a class="btn dark" href="' + esc(g[6]) + '" target="_blank" rel="noopener">Open rubric</a>' : '<p class="muted">The marking rubric for this gate will be linked here.</p>') + "</div></div>";
 }
 
-// ---------- Views ----------
 function overview() {
     const n = GATES.length, done = G.filter(x => x.k === "ok").length;
     const sent = G.filter(x => x.s).length, guideOk = G.filter(x => x.s && x.s.status === "approved").length;
@@ -568,7 +558,7 @@ function overview() {
         '<div class="hero-side"><b>' + done + " of " + n + " gates complete</b><div class=\"bar\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"" + pct + '" aria-label="Gate completion"><i style="width:' + pct + '%"></i></div>' +
         (next >= 0 ? '<a class="btn" href="#' + GATES[next][0] + '">Continue with ' + esc(GATES[next][0]) + I("arrow") + "</a>" : "<b>All gates complete</b>") + "</div></section>" +
         '<div class="stats">' +
-        '<div class="stat"><span class="sic a">' + I("upload") + '</span><div><b>' + sent + " / " + n + '</b><span class="t">Gates submitted</span></div></div>' +
+               '<div class="stat"><span class="sic a">' + I("upload") + '</span><div><b>' + sent + " / " + n + '</b><span class="t">Gates submitted</span></div></div>' +
         '<div class="stat"><span class="sic b">' + I("check") + '</span><div><b>' + guideOk + " / " + n + '</b><span class="t">Approved by guide</span></div></div>' +
         '<div class="stat"><span class="sic c">' + I("star") + '</span><div><b>' + sc.length + " / " + n + '</b><span class="t">Reviewed · ' + avg + "</span></div></div></div>" +
         "<h2>Quick actions</h2><p>Jump to the things you use most.</p>" +
@@ -605,7 +595,6 @@ function gateView(id) {
         (x.list.length ? '<div class="card"><h6>History</h6><div style="overflow-x:auto"><table><tr><th scope="col">Version</th><th scope="col">Date</th><th scope="col">Guide</th><th scope="col">Reviewer</th></tr>' + hist + "</table></div></div>" : "");
 }
 
-// ---------- Router ----------
 function render() {
     const key = (location.hash || "#overview").slice(1);
     const view = document.getElementById("view");
@@ -626,16 +615,13 @@ function render() {
 }
 window.addEventListener("hashchange", render);
 
-// =====================================================
-// Accessibility controls
-// =====================================================
 const A11Y_KEY = "gatetrack_a11y";
 const A11Y_DEFAULT = { size: 100, theme: "light", font: "default", lh: "normal", ls: "normal", ul: false, focus: false, cur: false, ruler: false, rm: false };
 let a11y = Object.assign({}, A11Y_DEFAULT);
 try {
     const saved = JSON.parse(localStorage.getItem(A11Y_KEY) || "null");
     if (saved) {
-        if (saved.hc && !saved.theme) saved.theme = "contrast";   // older saved settings
+        if (saved.hc && !saved.theme) saved.theme = "contrast";
         Object.keys(A11Y_DEFAULT).forEach(k => { if (saved[k] !== undefined) a11y[k] = saved[k]; });
     } else if (window.matchMedia) {
         if (matchMedia("(prefers-reduced-motion: reduce)").matches) a11y.rm = true;
@@ -672,13 +658,11 @@ document.getElementById("a11yPop").addEventListener("change", e => {
 });
 document.getElementById("a11yReset").onclick = () => { a11y = Object.assign({}, A11Y_DEFAULT); stopReading(); applyA11y("Accessibility settings reset"); };
 
-// Reading ruler follows the pointer and keyboard focus
 const ruler = document.getElementById("ruler");
 const moveRuler = y => { ruler.style.top = Math.max(0, y - ruler.offsetHeight / 2) + "px"; };
 document.addEventListener("mousemove", e => { if (a11y.ruler) moveRuler(e.clientY); });
 document.addEventListener("focusin", e => { if (a11y.ruler && e.target.getBoundingClientRect) { const r = e.target.getBoundingClientRect(); moveRuler(r.top + r.height / 2); } });
 
-// Read aloud (browser speech synthesis)
 function setReading(on) { document.getElementById("readTxt").textContent = on ? "Stop reading" : "Read this page aloud"; }
 function stopReading() { if ("speechSynthesis" in window) speechSynthesis.cancel(); setReading(false); }
 document.getElementById("readBtn").onclick = () => {
@@ -691,7 +675,6 @@ document.getElementById("readBtn").onclick = () => {
 window.addEventListener("beforeunload", () => { if ("speechSynthesis" in window) speechSynthesis.cancel(); });
 applyA11y();
 
-// ---------- Profile and pop-up menus ----------
 let lastBtn = null;
 function closePops(returnFocus) {
     document.querySelectorAll(".pop").forEach(p => p.classList.remove("show"));
@@ -729,7 +712,6 @@ document.addEventListener("keydown", e => {
 });
 document.getElementById("profBtn").textContent = (user.name || "S").trim().charAt(0).toUpperCase();
 
-// ---------- Load data ----------
 (async function () {
     try {
         const r = await fetch("/api/dashboard", { headers: { Authorization: "Bearer " + token } });
