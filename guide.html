@@ -5,11 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Guide Dashboard | GateTrack</title>
 <style>
-/* =====================================================
-   GateTrack – Student dashboard
-   All sizes use rem so the "Text size" control scales everything.
-   Themes (light / dark / high contrast) are plain CSS variables.
-   ===================================================== */
+
 :root{
   --bg:#f4f6f9;--card:#fff;--ink:#16213a;--mut:#566176;--line:#dde3ec;--line2:#eef1f6;
   --brand:#0b6e8a;--btn:#0b6e8a;--btn-ink:#fff;--btn-hover:#095a73;
@@ -50,7 +46,6 @@ h1,h2,h3,h4,h5,h6,p{margin:0}
 
 .app{display:flex;height:100%}
 
-/* ---------- Sidebar ---------- */
 aside{width:17.5rem;flex:none;background:linear-gradient(180deg,var(--side),var(--side2));color:var(--side-ink);display:flex;flex-direction:column;gap:.9rem;padding:1.1rem .9rem;overflow-y:auto;border-right:var(--bd) solid transparent}
 html[data-theme="contrast"] aside{border-right-color:#fff}
 .brand{display:flex;align-items:center;gap:.65rem;padding:.1rem .35rem .3rem}
@@ -87,7 +82,6 @@ html[data-theme="contrast"] .nv.on{outline:2px solid #fff}
 .foot button:hover{background:rgba(255,255,255,.08)}
 .foot button:focus-visible{outline:3px solid #8fe3f5;outline-offset:2px}
 
-/* ---------- Main + top bar ---------- */
 main{flex:1;min-width:0;overflow-y:auto;outline:none}
 .top{display:flex;align-items:center;gap:.8rem;padding:.7rem 1.5rem;background:var(--card);border-bottom:var(--bd) solid var(--line);position:sticky;top:0;z-index:5;color:var(--mut);font-size:.875rem;min-height:3.8rem}
 .top .year{font-weight:600;color:var(--ink);white-space:nowrap}
@@ -103,7 +97,6 @@ main{flex:1;min-width:0;overflow-y:auto;outline:none}
 .hb.av{border:0;background:linear-gradient(135deg,#0b2540,#0b6e8a);color:#fff;font-weight:700;font-size:1rem}
 html[data-theme="contrast"] .hb.av{background:#000;border:2px solid #fff}
 
-/* ---------- Pop-ups ---------- */
 .pop{display:none;position:absolute;right:0;top:calc(100% + .6rem);width:19rem;max-width:calc(100vw - 1.5rem);background:var(--card);border:var(--bd) solid var(--line);border-radius:.9rem;box-shadow:var(--shadow-hi);padding:1rem;z-index:30;color:var(--ink);font-size:.9rem}
 html[data-theme="contrast"] .pop{border-width:2px}
 .pop.show{display:block;animation:rise .18s ease both}
@@ -114,7 +107,6 @@ html[data-theme="contrast"] .pop{border-width:2px}
 .pop .pl:hover{background:var(--line2)}.pop .out{color:#c0152f}
 html[data-theme="dark"] .pop .out{color:#ff8a8a}
 
-/* ---------- Accessibility panel ---------- */
 .pop.a11y{width:23rem;max-height:calc(100vh - 5.5rem);overflow-y:auto;padding:0}
 .a11y-h{display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.1rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card);z-index:1;border-radius:.9rem .9rem 0 0}
 .a11y-h h2{font-size:1.05rem;display:flex;align-items:center;gap:.5rem}
@@ -150,7 +142,6 @@ input.sw:checked::after{transform:translateX(1.1rem)}
 .hint{font-size:.74rem;color:var(--mut);margin-top:.7rem;text-align:center}
 kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:.3rem;padding:0 .3rem;font:inherit;font-size:.72rem}
 
-/* ---------- Page content ---------- */
 #view{max-width:68rem;margin:0 auto;padding:1.6rem 1.5rem 3rem}
 #view>*{animation:rise .3s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -227,7 +218,7 @@ html[data-theme="contrast"] .gh{background:#000!important;border-color:#fff}
 .gh div{color:rgba(255,255,255,.9);font-size:.92rem}
 
 table{width:100%;border-collapse:collapse;font-size:.86rem}
-th,td{text-align:left;padding:.65rem .55rem;border-bottom:1px solid var(--line2);vertical-align:top}
+   th,td{text-align:left;padding:.65rem .55rem;border-bottom:1px solid var(--line2);vertical-align:top}
 th{color:var(--mut);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;border-bottom:1px solid var(--line)}
 .file{display:flex;align-items:center;gap:.5rem;margin:.3rem 0;color:var(--brand);cursor:pointer;overflow-wrap:anywhere;text-decoration:none}
 .file:hover{text-decoration:underline}
@@ -235,12 +226,10 @@ th{color:var(--mut);font-size:.7rem;letter-spacing:.06em;text-transform:uppercas
 .cb{flex:1;height:.5rem;background:var(--line2);border-radius:1rem;overflow:hidden}.cb i{display:block;height:100%;background:var(--brand)}
 .score{font-size:1.6rem;font-weight:700}
 
-/* chart */
 .gl{stroke:var(--line)}.gt{fill:var(--mut)}.gv{fill:var(--ink)}.gb{fill:var(--line)}
 .bar-ok{fill:var(--ok)}.bar-warn{fill:var(--warn)}
 html[data-theme="contrast"] .bar-ok,html[data-theme="contrast"] .bar-warn{stroke:#fff;stroke-width:2}
 
-/* ---------- Accessibility modes ---------- */
 html[data-font="readable"] body,html[data-font="readable"] button,html[data-font="readable"] input{font-family:Verdana,Tahoma,"Segoe UI",sans-serif}
 html[data-font="dyslexia"] body,html[data-font="dyslexia"] button,html[data-font="dyslexia"] input{font-family:"Comic Sans MS","Comic Neue","Trebuchet MS",Verdana,sans-serif}
 html[data-font="dyslexia"] body{letter-spacing:.03em;word-spacing:.1em}
@@ -255,7 +244,6 @@ html.rm *,html.rm *::before,html.rm *::after{animation:none!important;transition
 #ruler{position:fixed;left:0;right:0;height:2.6rem;top:40%;pointer-events:none;z-index:90;box-shadow:0 0 0 100vmax rgba(0,0,0,.42);border-top:2px solid #ffbf00;border-bottom:2px solid #ffbf00;display:none}
 html.ruler #ruler{display:block}
 
-/* ---------- Responsive ---------- */
 .scrim{display:none;position:fixed;inset:0;background:rgba(8,20,36,.5);z-index:15}
 @media(max-width:60rem){
   aside{position:fixed;inset:0 auto 0 0;z-index:20;transform:translateX(-100%);visibility:hidden;transition:transform .22s,visibility .22s;box-shadow:6px 0 28px rgba(0,0,0,.3);max-width:85vw}
@@ -270,7 +258,6 @@ html.ruler #ruler{display:block}
   .pop.a11y{position:fixed;right:.75rem;left:.75rem;top:4.2rem;width:auto;max-width:none}
 }
 
-/* ---------- Guide-specific ---------- */
 [hidden]{display:none!important}
 .sic.d{background:var(--line2);color:var(--brand)}
 .tbar{display:flex;gap:.75rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:.9rem}
@@ -309,7 +296,6 @@ html[data-theme="contrast"] .gchip{border:1px solid #fff;color:#fff}
 </head>
 <body>
 
-<!-- Icon sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
@@ -327,10 +313,9 @@ html[data-theme="contrast"] .gchip{border:1px solid #fff;color:#fff}
   <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
   <symbol id="i-speaker" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
   <symbol id="i-reset" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></symbol>
-  <!-- Universal access: circle, head, outstretched arms, body and legs -->
+
   <symbol id="i-a11y" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="7.2" r="1.3" fill="currentColor" stroke="none"/><path d="M6.8 10.2c3.4 1 6.6 1 10.4 0"/><path d="M12 10.8v3.4"/><path d="M9.2 18.3 12 14.2l2.8 4.1"/></symbol>
 </svg>
-
 
 <a class="skip" href="#main">Skip to main content</a>
 <div class="scrim" id="scrim"></div>
@@ -409,13 +394,12 @@ html[data-theme="contrast"] .gchip{border:1px solid #fff;color:#fff}
         </div>
       </div>
 
-
       <div class="wrap2"><button class="hb av" id="profBtn" type="button" aria-label="Guide profile" aria-haspopup="dialog" aria-expanded="false" aria-controls="profPop" title="Profile">G</button>
         <div class="pop" id="profPop" role="dialog" aria-label="Guide profile"></div></div>
     </header>
 
     <div id="view">
-      <!-- Overview -->
+
       <section class="vw" id="v-overview">
         <div id="ovHero"></div>
         <div class="stats" id="ovStats"></div>
@@ -425,14 +409,12 @@ html[data-theme="contrast"] .gchip{border:1px solid #fff;color:#fff}
         <div class="card"><div id="ovTable"><p class="muted">Loading submissions…</p></div></div>
       </section>
 
-      <!-- Teams -->
       <section class="vw" id="v-teams" hidden>
         <h1 class="pt">My teams</h1><p>The student teams assigned to you, with the latest status of every gate.</p>
         <div class="tgrid" id="teamGrid"></div>
         <div class="legend" style="margin-top:1rem"><span class="pill ok">Approved</span><span class="pill prog">Pending review</span><span class="pill warn">Correction requested</span><span class="pill none">Not submitted</span></div>
       </section>
 
-      <!-- Submissions -->
       <section class="vw" id="v-submissions" hidden>
         <h1 class="pt">Assigned student teams</h1><p>View the project submissions assigned to you and approve them or request corrections.</p>
         <div class="card">
@@ -449,7 +431,6 @@ html[data-theme="contrast"] .gchip{border:1px solid #fff;color:#fff}
         </div>
       </section>
 
-      <!-- Review decision -->
       <section class="vw" id="v-review" hidden>
         <h1 class="pt">Review submission</h1><p>Pick a submission from the table, then record your decision and feedback for the student.</p>
         <div class="card formcard">
@@ -457,7 +438,7 @@ html[data-theme="contrast"] .gchip{border:1px solid #fff;color:#fff}
             <input type="hidden" id="submissionId">
             <div class="sel" id="selectedSubmission">Click "Request correction" on a submission in the table to select it.</div>
             <label class="fl" for="decision">Decision</label>
-            <select class="in" id="decision" required>
+                        <select class="in" id="decision" required>
               <option value="">Select decision</option>
               <option value="approved">Approve</option>
               <option value="correction">Request correction</option>
@@ -471,7 +452,6 @@ html[data-theme="contrast"] .gchip{border:1px solid #fff;color:#fff}
         </div>
       </section>
 
-      <!-- Team progress -->
       <section class="vw" id="v-progress" hidden>
         <h1 class="pt">Team progress</h1><p>Marks given by the reviewer for each gate.</p>
         <div class="card">
@@ -488,7 +468,6 @@ html[data-theme="contrast"] .gchip{border:1px solid #fff;color:#fff}
 </div>
 
 <script>
-// ---------- Login check ----------
 const token = sessionStorage.getItem("token");
 const savedUser = sessionStorage.getItem("user");
 let user = {};
@@ -506,7 +485,6 @@ document.getElementById("logout").onclick = function () {
     location.href = "login.html";
 };
 
-// ---------- Helpers ----------
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g,
     c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const I = n => '<svg class="ic" aria-hidden="true"><use href="#i-' + n + '"/></svg>';
@@ -521,7 +499,6 @@ let subs = [], teams = [], progressData = { teams: [], submissions: [] }, gateLi
 const loadMessage = document.getElementById("loadMessage");
 const decisionMessage = document.getElementById("decisionMessage");
 
-// ---------- Open or download a submitted document (the server needs the login token) ----------
 async function openFile(submissionId, file) {
     const isPdf = /\.pdf$/i.test(file.original_name);
     const popup = isPdf ? window.open("", "_blank") : null;
@@ -534,13 +511,12 @@ async function openFile(submissionId, file) {
             throw new Error(text);
         }
         const url = URL.createObjectURL(await response.blob());
-        if (popup) popup.location = url;   // PDF opens in a new tab
+        if (popup) popup.location = url;
         else { const a = document.createElement("a"); a.href = url; a.download = file.original_name; document.body.appendChild(a); a.click(); a.remove(); }
         setTimeout(() => URL.revokeObjectURL(url), 60000);
     } catch (error) { if (popup) popup.close(); alert(error.message); }
 }
 
-// ---------- Tables ----------
 function rowHtml(s) {
     const v = stOf(s), id = esc(idOf(s));
     const files = (Array.isArray(s.files) ? s.files : []).map(f => '<a class="file" href="#" data-s="' + id + '" data-f="' + esc(f.id) + '" data-n="' + esc(f.original_name) + '">' + I("file") + "<span>" + esc(f.original_name) + "</span></a>").join("") || "—";
@@ -571,7 +547,7 @@ function teamCard(t) {
     return '<article class="tc' + (pend || cor ? " alert" : "") + '"><div class="tc-h"><div><h3>' + esc(t.team_name || "Team") + '</h3><div class="pj">' + esc(t.project_title || "No project yet") + "</div></div>" +
         '<span class="gid" style="--ac:var(--brand)">Team ' + esc(t.team_number || "—") + "</span></div>" +
         '<div class="gchips" role="group" aria-label="Gate status">' + chips + "</div>" +
-        '<div class="tc-s"><span><b>' + pend + "</b> pending</span><span><b>" + cnt("approved") + "</b> approved</span><span><b>" + cor + "</b> corrections</span></div>" +
+        '<div class="tc-s"><span><b>' + pend + "</b> pending</span><span><b>' + cnt("approved") + "</b> approved</span><span><b>' + cor + "</b> corrections</span></div>" +
         '<div class="tc-a"><button type="button" class="sm' + (pend ? " pri" : "") + '" data-teamact="subs" data-tid="' + esc(t.id) + '">' + (pend ? "Review " + pend + " pending" : "View submissions") + '</button>' +
         '<button type="button" class="sm" data-teamact="progress" data-tid="' + esc(t.id) + '">Marks and progress</button></div></article>';
 }
@@ -617,7 +593,6 @@ function renderAll() {
     drawNav();
 }
 
-// ---------- Sidebar ----------
 const VIEWS = { overview: "Overview", teams: "My teams", submissions: "Submissions", review: "Review decision", progress: "Team progress" };
 function navItems() {
     const pend = subs.filter(s => stOf(s) === "pending").length;
@@ -656,7 +631,6 @@ document.getElementById("menu").onclick = () => sideOpen(!document.getElementByI
 document.getElementById("scrim").onclick = () => sideOpen(false);
 document.getElementById("nav").addEventListener("click", () => sideOpen(false));
 
-// ---------- Router ----------
 function currentKey() { const k = (location.hash || "#overview").slice(1); return VIEWS[k] ? k : "overview"; }
 function route() {
     const k = currentKey();
@@ -671,7 +645,6 @@ function route() {
 window.addEventListener("hashchange", route);
 function go(k) { if (location.hash !== "#" + k) location.hash = "#" + k; route(); }
 
-// ---------- Actions in the tables ----------
 document.getElementById("view").addEventListener("click", e => {
     const f = e.target.closest(".file");
     if (f) { e.preventDefault(); openFile(f.dataset.s, { id: f.dataset.f, original_name: f.dataset.n }); return; }
@@ -685,7 +658,7 @@ document.getElementById("view").addEventListener("click", e => {
     const ta = e.target.closest("[data-teamact]");
     if (ta) {
         if (ta.dataset.teamact === "subs") {
-            teamFilter = ta.dataset.tid;
+                       teamFilter = ta.dataset.tid;
             const t = teams.find(x => String(x.id) === String(teamFilter));
             filter = t && subs.some(s => belongs(s, t) && stOf(s) === "pending") ? "pending" : "all";
             renderAll(); go("submissions");
@@ -709,7 +682,6 @@ document.getElementById("view").addEventListener("click", e => {
     }
 });
 
-// ---------- Send the guide's decision to the server ----------
 async function sendDecision(submissionId, decision, comments) {
     decisionMessage.textContent = "Submitting decision…";
     decisionMessage.className = "msg";
@@ -760,7 +732,6 @@ document.getElementById("decisionForm").addEventListener("submit", async functio
     button.disabled = false;
 });
 
-// ---------- Team progress graph (marks per gate) ----------
 function drawProgress() {
     const teamId = document.getElementById("progressTeam").value;
     const gates = gateList.map(g => g.id);
@@ -800,16 +771,13 @@ function fillTeams() {
     if (keep && teams.some(t => String(t.id) === keep)) select.value = keep;
 }
 
-// =====================================================
-// Accessibility controls
-// =====================================================
 const A11Y_KEY = "gatetrack_a11y";
 const A11Y_DEFAULT = { size: 100, theme: "light", font: "default", lh: "normal", ls: "normal", ul: false, focus: false, cur: false, ruler: false, rm: false };
 let a11y = Object.assign({}, A11Y_DEFAULT);
 try {
     const saved = JSON.parse(localStorage.getItem(A11Y_KEY) || "null");
     if (saved) {
-        if (saved.hc && !saved.theme) saved.theme = "contrast";   // older saved settings
+        if (saved.hc && !saved.theme) saved.theme = "contrast";
         Object.keys(A11Y_DEFAULT).forEach(k => { if (saved[k] !== undefined) a11y[k] = saved[k]; });
     } else if (window.matchMedia) {
         if (matchMedia("(prefers-reduced-motion: reduce)").matches) a11y.rm = true;
@@ -846,13 +814,11 @@ document.getElementById("a11yPop").addEventListener("change", e => {
 });
 document.getElementById("a11yReset").onclick = () => { a11y = Object.assign({}, A11Y_DEFAULT); stopReading(); applyA11y("Accessibility settings reset"); };
 
-// Reading ruler follows the pointer and keyboard focus
 const ruler = document.getElementById("ruler");
 const moveRuler = y => { ruler.style.top = Math.max(0, y - ruler.offsetHeight / 2) + "px"; };
 document.addEventListener("mousemove", e => { if (a11y.ruler) moveRuler(e.clientY); });
 document.addEventListener("focusin", e => { if (a11y.ruler && e.target.getBoundingClientRect) { const r = e.target.getBoundingClientRect(); moveRuler(r.top + r.height / 2); } });
 
-// Read aloud (browser speech synthesis)
 function setReading(on) { document.getElementById("readTxt").textContent = on ? "Stop reading" : "Read this page aloud"; }
 function stopReading() { if ("speechSynthesis" in window) speechSynthesis.cancel(); setReading(false); }
 document.getElementById("readBtn").onclick = () => {
@@ -865,8 +831,6 @@ document.getElementById("readBtn").onclick = () => {
 window.addEventListener("beforeunload", () => { if ("speechSynthesis" in window) speechSynthesis.cancel(); });
 applyA11y();
 
-
-// ---------- Profile and pop-up menus ----------
 let lastBtn = null;
 function closePops(returnFocus) {
     document.querySelectorAll(".pop").forEach(p => p.classList.remove("show"));
@@ -904,7 +868,6 @@ document.addEventListener("keydown", e => {
 });
 document.getElementById("profBtn").textContent = (user.name || "G").trim().charAt(0).toUpperCase();
 
-// ---------- Load data ----------
 async function load() {
     loadMessage.textContent = "";
     try {
